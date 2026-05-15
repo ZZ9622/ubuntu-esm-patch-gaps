@@ -1,0 +1,7 @@
+sources/
+upstream/
+/tmp/
+*.o
+*.so
+*.a
+.DS_Store
